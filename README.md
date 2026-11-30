@@ -57,7 +57,7 @@ This project demonstrates the use of structures, functions, conditional statemen
 
 Author
 
-Your Name
+Vikas Sahu
 
 License
 
