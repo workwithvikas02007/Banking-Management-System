@@ -21,7 +21,7 @@ Concepts: Structures, Functions, Loops, Switch Case, File Handling
 How to Run
 Clone this repository:
 bash
-git clone https://github.com/YOUR-USERNAME/Banking-Management-System.git
+git clone https://github.com/workwithvikas02007/Banking-Management-System.git
 
 Open the project folder.
 Compile the program:
