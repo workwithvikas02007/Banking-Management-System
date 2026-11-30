@@ -1,0 +1,12 @@
+
+# Compiled program files
+*.exe
+*.o
+*.out
+
+# Banking database (contains account information)
+bank.dat
+temp.dat
+
+# IDE files
+.vscode/
